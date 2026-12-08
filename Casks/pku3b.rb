@@ -2,8 +2,8 @@
 #                https://docs.brew.sh/Adding-Software-to-Homebrew#cask-stanzas
 # PLEASE REMOVE ALL GENERATED COMMENTS BEFORE SUBMITTING YOUR PULL REQUEST!
 cask "pku3b" do
-  version "0.16.2"
-  sha256 "a4b7a756f56a1d26e226cb0c41e7ec7b81f5eefcead0a7563b32daf158e1db42"
+  version "0.17.0"
+  sha256 "bccf730508c8b49744f260ef1d48c5b2338ebfdc66fc09d8ae902174fb99552c"
 
   url "https://github.com/sshwy/pku3b/releases/download/#{version}/pku3b-#{version}-aarch64-apple-darwin.tar.gz"
   name "pku3b"
